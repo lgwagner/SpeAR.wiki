@@ -4,7 +4,7 @@ Imports allow specifications to reference elements in other files. Using an impo
 
 # Example
 
-![simple specification using imports](http://i.imgur.com/4IqeK97.png)
+![simple specification using imports](http://i.imgur.com/qce2e9G.png)
 
 In it, the specification named *imports* imports the definitions file *import_definitions.spear* which defines: 
 
