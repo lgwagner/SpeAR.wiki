@@ -6,7 +6,7 @@ Imports allow specifications to reference elements in other files. Using an impo
 
 ![simple specification using imports](http://i.imgur.com/4IqeK97.png)
 
-In it, the specification named *imports* imports the definitions file *import_definitions.spear* which defines 
+In it, the specification named *imports* imports the definitions file *import_definitions.spear* which defines: 
 
 * units of meters
 * a type called meters (an integer base type, with attached units of meters)
