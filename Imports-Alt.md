@@ -1,28 +1,29 @@
-# Description
+``# Description
 
 Imports allow specifications to reference elements in other files. Using an import statement allows the user to import a [Definitions]() file, or another [Specification](). Performing an import will make elements of the imported file visible to the importing specification.
 
 # Example
 Consider the following example specification:
-<Specification imports
 
-Imports:
-	import "import_definitions.spear"
+`Specification imports`
 
-Inputs:
-	a : meters_int
+`Imports:`
+	`import "import_definitions.spear"`
 
-Outputs:
-	z : meters_int
+`Inputs:`
+	`a : meters_int`
 
-Assumptions:
-	a0: a >= 0 m
+`Outputs:`
+	`z : meters_int`
 
-Requirements:
-	r0: z == a + c1 
+`Assumptions:`
+	`a0: a >= 0 m`
+
+`Requirements:`
+	`r0: z == a + c1 `
 	
-Properties:
-	p0: z > a>
+`Properties:`
+	`p0: z > a`
 
 * units of meters
 * a type called meters (an integer base type, with attached units of meters)
