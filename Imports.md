@@ -20,5 +20,5 @@ TBD
 # Rules
 Specifications can import other specifications or definitions files. Definitions files may import other definitions files, but cannot import specifications.
 
-Circular import chains will be identified by the tool in real-time.
+Circular import chains will be identified by the tool in realtime.
 
