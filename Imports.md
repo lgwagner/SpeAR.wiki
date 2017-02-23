@@ -18,7 +18,7 @@ The importing specification can then reference elements from the imported file a
 TBD
 
 # Rules
-Specifications can import other specifications or definitions files. 
+Specifications can import other specifications or definitions files. Definitions files may import other definitions files, but cannot import specifications.
 
-Definitions files may import other definitions files, but should not import other specifications. This is not enforced by the tool, but the utility of importing a specification from a definition is questionable at best.
+Circular import chains will be identified by the tool in real-time.
 
