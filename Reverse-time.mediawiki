@@ -20,7 +20,8 @@ Since the display is only three digits the maximum value shown to the user is 9:
 
 == [[Constraint|Requirements]] ==
 The challenging aspect of this component was achieved in the macros section with the calculations on the digit locations. This section formalizes the associations.
-[[File:Digital Readout(Labeled).png|frameless|left|150px]]
+
+[[File:150px-Digital_Readout(Labeled).png|frameless|left|150px]]
 
 == [[Constraint|Properties]] ==
 The properties of this component enforce the left, middle, right digit bounds.
