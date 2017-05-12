@@ -35,7 +35,7 @@ Create or select a workspace (e.g., C:\spear_workspace).
 
 Once the workspace is open, select Z3 as the SMT Solver by going to Window -> Preferences -> Spear -> Analysis and selecting Z3 from the drop down menu next to "SMT Solver." Also, set the number of PDR instances to 1. (If your computer has more than four cores, you may set the number of PDR instances to four less than the number of cores.) 
 
-[[images/SpeAR Preferences RC 21.PNG]]
+[[images/SpeAR_Preferences_RC_21.PNG]]
 
 If Z3 was installed properly, it should be listed as a detected solver when “Check if available” is clicked.
 
