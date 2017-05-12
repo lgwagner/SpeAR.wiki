@@ -24,8 +24,8 @@ The outputs of this component provides the left, middle, and right digits to the
 == [[Macros]] ==
 These macros provide easy to access reach back to the previous values of the left, middle, and right digits in the display. It is worth noting a particular aspect of the ''previous'' keyword. When a user uses ''previous'' it is often a good idea (but not required) to also use the ''with initial value'' form of the statement. This is because at the first time step the previous has no historical value and therefore can be manipulated by the model checker to be anything that would invalidate the system. The user can fully define this call with the use of ''with initial value'' which informs the model checker that at the first time step if a previous is requested this is the value. Essentially, this is an assumption established by the user for a particular case.
 
-== [[Constraints]] ==
+== [[Constraint|Requirements]] ==
 All of these requirements manage how the data entered into the keypad is stored in the system.
 
-== [[Properties]] ==
+== [[Constraint|Properties]] ==
 The properties here ensure that the values in all of the digit locations are valid.
