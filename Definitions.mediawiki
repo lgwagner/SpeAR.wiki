@@ -1,0 +1,6 @@
+The definitions file is an element to capture frequently used elements for defining a family of specifications. Every section of a definitions file is optional, however an empty definitions file serves no useful purpose. The sections allowed in a specification are:
+* [[Imports]]
+* [[Units]]
+* [[Types]]
+* [[Constants]]
+* [[Patterns]]
