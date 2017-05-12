@@ -6,22 +6,21 @@ This component is provided the internal time representation of the seconds remai
 
 [[images/Seconds_to_Display_samples_sml.png|frameless|left]]
 
-== [[Inputs]] ==
+== [[Variable|Inputs]] ==
 This is the time that must be converted.
 
-== [[Outputs]] ==
+== [[Variable|Outputs]] ==
 The outputs represent the numeral single digits at each display location (left, middle, and right).
 
 == [[Macros]] ==
 This macro block does all the calculations to determine the values at each digit location. In such a [[specification]] file, this technique allows for the calculations to remain separate from the behavior definitions. 
 
-== [[Assumptions]] ==
+== [[Constraint|Assumptions]] ==
 Since the display is only three digits the maximum value shown to the user is 9:99. This is an improper time representation but it can be entered. ''Challenge - How would the system have to be changed if you wanted only proper M:SS notation?''
 
-== [[Requirements]] ==
+== [[Constraint|Requirements]] ==
 The challenging aspect of this component was achieved in the macros section with the calculations on the digit locations. This section formalizes the associations.
+[[File:Digital Readout(Labeled).png|frameless|left|150px]]
 
-[[images/150px-Digital_Readout(Labeled).png|frameless|left|150px]]
-
-== [[Properties]] ==
+== [[Constraint|Properties]] ==
 The properties of this component enforce the left, middle, right digit bounds.
