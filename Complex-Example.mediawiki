@@ -24,7 +24,7 @@ The sub-components of the system will can be seen in the following diagram (gene
 This is a [[Definitions]] file that will define a number of the data types to be used across all the of the component specification files.
 
 === [[Microwave]] ===
-This is the overarching [[Specifications]] file for the complete microwave oven system. The overall safety properties are defined here. The sub-components defining the system are lifted to this file in order for the functionality that each provides to be included in the composed system. How this is accomplished will be discussed in the Microwave.spear file section.
+This is the overarching [[Specification]] file for the complete microwave oven system. The overall safety properties are defined here. The sub-components defining the system are lifted to this file in order for the functionality that each provides to be included in the composed system. How this is accomplished will be discussed in the Microwave.spear file section.
 
 === [[Mode logic]] ===
 This is the sub-component that governs the current operating mode of the system. Many may find that this component represents a state machine (or automaton) of the control logic of the appliance. For this example there will be three modes of operation; SETUP, COOKING, SUSPENDED. Only one of the modes can be active at any one time.
