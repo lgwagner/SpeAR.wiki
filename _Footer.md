@@ -1,1 +1,1 @@
-Approved for Public Release; Distribution Unlimited (Case Number: 88ABW-2017-2132) TEST
+Approved for Public Release; Distribution Unlimited (Case Number: 88ABW-2017-2132)
