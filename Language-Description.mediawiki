@@ -4,5 +4,3 @@ The SpeAR specification language allows users to write files of type different t
 The SpeAR language is designed to allow users to capture complex temporal relationships using a somewhat sophisticated expression language based on Lustre and Past-Time only Linear Temporal Logic, which is often referred to as PLTL. PLTL allows one to describe a predicate that should hold from the beginning of a program's execution to the program's current state of execution. It is backward looking, hence Past-Time.<br/>
 
 The SpeAR language can capture many different types of temporal relationship, but there are things that are expressible in Lustre that cannot be represented in SpeAR. For those situations, users are encouraged to investigate the use of [[Patterns]] which are able to harness the full expressive capability of the Lustre language. Patterns can be called similarly to functions. This allows them to be easily used within specifications when appropriate.
-
-==Formal Semantics==
