@@ -6,7 +6,7 @@ With the exception of abstract types, type-checking in SpeAR is structural. That
 The following sections describe and define the types supported by SpeAR.
 
 ==Primitive Types==
-SpeAR supports the primitive datatypes of boolean, integer, and reals. Integers and reals in SpeAR are modeled with infinite precision; integers are from negative infinity to positive infinity and reals are modeled as infinite precision rationals. Primitive types are the only SpeAR types that do not have to be defined in the [[Types]] section of a [[Specification]] or [[Definitions]] file. Instead, when declaring an [[Inputs|input]], [[Outputs|output]], or [[State|local]] variable the user can identify the type of that variable as a primitive type directly in the declaration.
+SpeAR supports the primitive datatypes of boolean, integer, and reals. Integers and reals in SpeAR are modeled with infinite precision; integers are from negative infinity to positive infinity and reals are modeled as infinite precision rationals. Primitive types are the only SpeAR types that do not have to be defined in the [[Types]] section of a [[Specification]] or [[Definitions]] file. Instead, when declaring an [[Variable|input]], [[Variable|output]], or [[Variable|local]] variable the user can identify the type of that variable as a primitive type directly in the declaration.
 
 [[images/Primitive_type_example.png|A simple example demonstrating how primitive types are used.]]
 
