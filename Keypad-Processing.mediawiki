@@ -13,10 +13,10 @@ This component handles how the time entry of the display in conducted. Using a s
 == [[Imports]] ==
 In this component it is only necessary to have access to the the global data types.
 
-== [[Inputs]] ==
+== [[Variable|Inputs]] ==
 This component uses the user_input_type to capture the keypad entries. Looking closely at that enumeration, one may notice that there is a NULL entry. Since this analysis conducts synchronous validation then when the keypad is not being pressed is still an entry to the keypad processing component. 
 
-== [[Outputs]] ==
+== [[Variable|Outputs]] ==
 [[images/150px-Digital_Readout(Labeled).png|frameless|left|150px]]
 
 The outputs of this component provides the left, middle, and right digits to the display. 
@@ -24,7 +24,7 @@ The outputs of this component provides the left, middle, and right digits to the
 == [[Macros]] ==
 These macros provide easy to access reach back to the previous values of the left, middle, and right digits in the display. It is worth noting a particular aspect of the ''previous'' keyword. When a user uses ''previous'' it is often a good idea (but not required) to also use the ''with initial value'' form of the statement. This is because at the first time step the previous has no historical value and therefore can be manipulated by the model checker to be anything that would invalidate the system. The user can fully define this call with the use of ''with initial value'' which informs the model checker that at the first time step if a previous is requested this is the value. Essentially, this is an assumption established by the user for a particular case.
 
-== [[Requirements]] ==
+== [[Constraints]] ==
 All of these requirements manage how the data entered into the keypad is stored in the system.
 
 == [[Properties]] ==
