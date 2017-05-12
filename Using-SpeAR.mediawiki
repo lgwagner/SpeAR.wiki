@@ -3,31 +3,31 @@
 We have provided some examples together with the installation of SpeAR to help the new user get started using the tool. If you are using the default workspace (./workspace), you should already see the ‘examples’ project in the Project Explorer View of SpeAR. If not, follow these steps to import the ‘examples’ project.
 
 First, select File -> Import from the SpeAR menu. Alternatively, right-click in the Project Explorer View and select “Import.”
- 
-[[images/Import_project.png]]
+
+[[images/import_project.png]]
 
 Select “Existing Projects into Workspace” and click “Next.”
 
-[[images/Existing_projects_into_workspace.png]]
+[[images/existing_projects_into_workspace.png]]
 
 Browse to the ‘examples’ folder in the workspace subfolder of the SpeAR installation and select OK. 
 
-[[images/Browse_for_folder.png]]
+[[images/browse_for_folder.png]]
 
 Ensure the box is checked for the ‘examples’ project and select “Finish.”
 
-[[images/Finish_import.png]]
+[[images/finish_import.png]]
  
 == Running analysis ==
 
 === Open a file ===
 Before running analysis, you must open the file in the SpeAR Editor. This is done by double-clicking on the file in the Project Explorer View. Alternatively, you can right-click on the file and select ‘Open’ or ‘Open With’ -> ‘SpeAR Editor.’ Use one of these two options to open examples -> user-guide -> thermostat -> thermostat.spear in the SpeAR Editor.
 
-[[images/Thermostat_proj_exp.png]]
+[[images/thermostat_proj_exp.png]]
 
 In the SpeAR Editor View, you should see the contents of the thermostat.spear file.
  
-[[images/Thermostat_spear.png]]
+[[images/thermostat_spear.png]]
 
 === Running logical entailment analysis ===
 
@@ -35,7 +35,7 @@ Logical entailment analysis it the primary SpeAR analysis. It checks whether eac
 
 There are two ways to run logical entailment analysis. The easiest way is to click the [[images/logical_entailment.png]] button in the menu. The other way to run logical entailment analysis is to select SpeAR -> Check Logical Entailment from the menu. Use one of these two options to run logical entailment analysis on thermostat.spear. The Analysis Results View should appear automatically at the bottom of the SpeAR window.
 
-[[images/Entailment_results.png]]
+[[images/entailment_results.png]]
  
 
 The green checkmark shows that each property has been proved valid. That is, each of the properties stated in the Properties section of the file is a logical consequence of the set of assumptions and requirements. This is also indicated by the word “Valid” for each property in the “Result” column.
@@ -45,60 +45,60 @@ In this subsection, we will walk through how to view a counterexample and how to
 
 Let’s start by running logical entailment analysis on an example with a failed property. Open thermostat_underspecified.spear in the SpeAR Editor.
 
-[[images/Thermostat_underspecified_proj_exp.png]]
+[[images/thermostat_underspecified_proj_exp.png]]
 
-[[images/Thermostat_underspecified_spear.png]]
+[[images/thermostat_underspecified_spear.png]]
 
 Run logical entailment analysis on thermostat_underspecified.spear. The Analysis Results should appear as shown below.
 
-[[images/Entailment_results_with_counterex.png]]
+[[images/entailment_results_with_counterex.png]]
 
 Note that for this file, one of the properties (p_elatch) is invalid as shown with the red box and exclamation point, as well as with the word “Invalid” in the “Result” column.
 
 SpeAR provides the user a counterexample for each invalid property to help the user understand the problem. To view the counterexample to p_elatch, right-click on p_elatch in the Analysis Results View and select a viewing method. The “View Counterexample in Eclipse” method is preferred by most users because data is collapsed automatically. The “View Counterexample in Excel” method is useful for saving and sharing counterexamples. We will choose “View Counterexample in Eclipse.”
 
-[[images/View_counterex.png]]
+[[images/view_counterex.png]]
 
 If you selected “View Counterexample in Eclipse,” you should see the Counterexample View appear as shown below. Note that the actual values in the counterexample you see may differ from those shown below. The tool presents the user with a counterexample, but the counterexample is not unique. 
 
-[[images/Counterex_entailment.png]]
+[[images/counterex_entailment.png]]
 
 The columns “Step 1” and “Step 2” refer to the first and second timesteps, respectively. SpeAR typically finds a counterexample with a minimum number of steps. As you can see in the p_elatch row of the Counterexample View, the p_elatch property is initially true but then becomes false on the second timestep. To understand this property further, let’s look at the p_elatch statement in the thermostat_underspecified specification (i.e., in thermostat_underspecified.spear). It is as shown below.
  
-[[images/P_elatch.png]]
+[[images/p_elatch.png]]
 
 This property states that once the heater command is ERROR, it remains equal to ERROR. Reviewing the requirements, we see that r2 specifies the condition under which the heater_command is equal to ERROR. 
 
-[[images/R2_therm.png]]
+[[images/r2_therm.png]]
  
 If the timer is greater than TIMEOUT, then the heater_command is equal to ERROR. The TIMEOUT constant is set to 10 as shown in the ‘Constants’ section of the file.
  
-[[images/Constants_therm.png]]
+[[images/constants_therm.png]]
 
 Looking back at the counterexample, we see that the timer is equal to 11 on Step 1 and is equal to 10 on Step 2. The timer appears to be “counting down,” but requirement r2 seems to indicate the author expected the timer to be counting up to TIMEOUT. Reviewing the thermostat_underspecified specification a second time reveals that no behavior has been specified for the timer. 
 
 Add a new requirement r3 to the Requirements section of the file. (If you wish, you may first save the file with a new name by going to File -> Save As in the menu.)
  
-[[images/R3_therm.png]]
+[[images/r3_therm.png]]
 
 After adding the new requirement, run logical entailment analysis again. All properties should now be proven valid.
 
-[[images/Entailment_results_therm_fix.png]]
+[[images/entailment_results_therm_fix.png]]
 
 === Running consistency analysis ===
 Logical entailment is only valid if the captured requirements and assumptions are not conflicting. When there is a conflict among requirements or assumptions, the logical conjunction of the constraints is false, and thus the logical implication of any property is vacuously true. 
 
 Let’s run consistency analysis on an example. First, open examples -> user-guide -> consistency -> consistency.spear in the SpeAR editor. 
  
-[[images/Consistency_proj_exp.png]]
+[[images/consistency_proj_exp.png]]
 
 To run consistency analysis, click the [[images/Logical_consistency.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Logical Consistency from the menu. The Analysis Results View should appear automatically and show an invalid results for ‘consistent.’
  
-[[images/Consistency_spear.png]]
+[[images/consistency_spear.png]]
 
 By right-clicking on the word ‘consistent’ and selecting “Show Conflicting Constraints,” you can view a minimum (or near-minimum) set of conflicting constraints. In this case, the assumption a0 that x is positive and the requirement r0 that y is negative conflict with the requirement r1 that y is greater than x.
 
-[[images/Conflicting_constraints.png]]
+[[images/conflicting_constraints.png]]
  
 Consistency analysis can only identify conflicts that occur for all inputs within a finite number of steps (see [[Appendix B]]). A more powerful check for conflicts is called realizability analysis and is described in the next subsection.
 
@@ -107,25 +107,25 @@ While consistency analysis is useful, it is not sufficient to find all conflicts
 
 A specification is ''realizable'' if it is possible to construct an implementation that satisfies all of the assumptions and requirements. Let’s look at an example. Open examples -> user-guide -> realizability -> realizabilityTest1.spear in the SpeAR Editor. 
  
-[[images/RealizabilityTest1_proj_exp.png]]
+[[images/realizabilityTest1_proj_exp.png]]
 
-To run realizability analysis, click the [[images/Realizability.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Realizability from the menu. The Analysis Results View should pop up, showing an invalid result for “SpeAR Realizability Result.” 
+To run realizability analysis, click the [[images/realizability.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Realizability from the menu. The Analysis Results View should pop up, showing an invalid result for “SpeAR Realizability Result.” 
 
-[[images/RealizabilityTest1 spear.png]]
+[[images/realizabilityTest1 spear.png]]
  
 Right-click on “SpeAR Realizability Result” and select “View Counterexample in Eclipse.” A realizability counterexample is a trace where two or more of the assumptions and requirements are in conflict. In this case, we have just two requirements and they are both shown to be false for this counterexample.
  
-[[images/Counterex_realizability.png]]
+[[images/counterex_realizability.png]]
 
 The input value for a in this example is three. Note that when a is equal to three, requirement r1 says b is equal to two, but requirement r2 says that b is equal to four. This is clearly a conflict. 
 
 One possible solution is to change the condition of requirement r1 to be “a < 3.” Make this change, saving the file with a new name if you wish.
  
-[[images/R1_realizabilityTest1.png]]
+[[images/r1_realizabilityTest1.png]]
 
 Running realizability analysis a second time shows that the specification is now realizable.
  
-[[images/RealizabilityTest1_results_after_fix.png]]
+[[images/realizabilityTest1_results_after_fix.png]]
 
 Realizability analysis is very important for finding conflicts amongst assumptions and requirements. Without it, the user is likely to prove some properties that are not actually true for all inputs. Note, for example, that without the fix to r1 in realizabilityTest1.spear, the user can prove the property that a is not equal to three, even though there is no such assumption about the input.
 
@@ -138,19 +138,19 @@ So far we have worked with existing files in existing projects. In this subsecti
 
 To create a new project, go to File -> New -> Project. 
 
-[[images/New_project.png]]
+[[images/new_project.png]]
 
 In the New Project Wizard, select General -> Project, and then click “Next.”
  
-[[images/Project_wizard.png]]
+[[images/project_wizard.png]]
 
 Give your project a name and select a location for the project. In this example, we will create an “arithmetic” project. We recommend choosing a permanent location outside the workspace. Then click “Finish." 
  
-[[images/New_project_finish.png]]
+[[images/new_project_finish.png]]
 
 A new project with your project name should appear in the Project Explorer View.
 
-[[images/New_project_project_exp.png]]
+[[images/new_project_project_exp.png]]
 
 You can now create new files in this project. That process is described in the next subsection.
 
@@ -160,15 +160,15 @@ Before creating a specification file, you need a project to add the file to. If 
 
 We will now walk through how to create a new specification using the SpeAR File Wizard. First, select (click on) the project you wish to add the new file to, and then select File -> New -> Other from the menu.
 
-[[images/New_other_file.png]]
+[[images/new_other_file.png]]
 
 From the New File Wizard, select SpeAR -> Create new SpeAR specification file. Then click “Next.” 
 
-[[images/New_spear_spec_file.png]]
+[[images/new_spear_spec_file.png]]
  
 Confirm that the Container is the project you want the file added to. Give the file a name with the spear extension (we’ll use adder.spear in this example), and then click “Finish.” Note that hyphens are not allowed in SpeAR specification names, so it is best not to use them in the file names either.
 
-[[images/Name_spear_spec.png]]
+[[images/name_spear_spec.png]]
  
 If you receive a pop-up asking if you want to convert your project to an Xtext project, select “Yes.”
 
@@ -180,7 +180,7 @@ The template file includes all the possible sections of a SpeAR file together wi
 
 We will now fill in the contents of a specification for an adder (i.e., an addition operator) as an example. Note that the specification name matches the file name by default, so we do not need to modify the specification name. The first thing we need are two inputs to add. In the ‘Inputs’ section, add two input variables. We will need to pick a type for these. Let’s use integers for this example.
 
-[[images/Inputs_adder.png]]
+[[images/inputs_adder.png]]
  
 Note that there are two ways to declare the type. You can use the symbol ‘:’ or the phrase “is an.” (The phrase “is a” is also supported.)
 
