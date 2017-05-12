@@ -17,7 +17,7 @@ Browse to the ‘examples’ folder in the workspace subfolder of the SpeAR inst
 Ensure the box is checked for the ‘examples’ project and select “Finish.”
 
 [[images/finish_import.png]]
- 
+
 == Running analysis ==
 
 === Open a file ===
