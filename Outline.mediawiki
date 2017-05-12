@@ -1,0 +1,53 @@
+# [[Introduction]]
+#* Motivation for Spear
+#* Overview of Users Guide/Wiki
+# [[Installation Instructions]]
+#* Install SpeAR
+#* Install Z3 and add it to the path
+#* Install Graphviz and add it to the path (optional)
+#* Set SpeAR Preferences
+# [[Overview of SpeAR ]]
+#* Thermostat Example
+#* Inputs, Outputs, State
+#* Assumptions
+#* Requirements
+#* Properties
+# [[Using SpeAR]]
+#* Import an existing project
+#* Running analysis
+#** Open a file
+#** Running logical entailment analysis
+#** Viewing a counterexample
+#** Running consistency analysis
+#** Running realizability analysis
+#* Creating a new project
+#* Creating a new specification with the SpeAR File Wizard
+# [[Complex Example]]
+#* (Maybe two tanks)
+#* Definitions file
+#* Calling another spec from a spec (composition)
+#* Introduce additional useful grammar elements
+# [[Software Engineering Process Inclusion]]
+#* Attributes
+#* Exporting SpeAR Requirements to Excel
+#* Traceability
+# [[Language Description]]
+#* List all grammar elements (use demo file?)
+#* Finer points of grammar--interpretation and meaning
+#** no else defaults to true
+#** binding in “prev x with initial value y > 0” (“with initial value” binds tighter than “>”)
+#** limitations and advice on spec calls (not allowed in macro, can be used as Boolean (a==spec(b)) in a more complex expression)
+#*** Maybe: (mode==X) implies |r,s| == spec specB(e,f)
+#* Advanced grammar elements (O, H, etc.)--not intended for the average user and not necessary
+# [[Analyses]]
+#* [[JKind]]
+#* [[Logical Entailment]]
+#* [[Logical Consistency]]
+#** Checks up to 8 steps by default. Configurable in Preferences (Depth of Consistency)
+#* [[Realizability]]
+#* [[Traceability]]
+# [[Configuration of SpeAR Preferences]]
+#* Configuration of Analysis 
+#** Toggling generation of Lustre files
+#** Depth of logical consistency checking
+#** More
