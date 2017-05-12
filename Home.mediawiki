@@ -1,0 +1,5 @@
+Welcome to the SpeAR wiki!
+
+Check out the site [[Outline|outline]]! <br />
+
+[https://github.com/lgwagner/SpeAR/issues List of bugs and feature requests]
