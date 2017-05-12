@@ -3,7 +3,8 @@ Logical entailment is an analysis that shows that the assumptions and requiremen
 Logical entailment analysis also supports [[Traceability]], when the IVC option is enabled through the [[Appendix C: Configuration of SpeAR Preferences|Preferences]] page.
 
 ==Example==
-![spear_icon](https://github.com/lgwagner/SpeAR/tree/master/com.rockwellcollins.spear.ui/icons)
+![broken](https://github.com/lgwagner/SpeAR/tree/master/com.rockwellcollins.spear.ui/icons/spear_icon.png)
+
 [[File:Partial for logical entailment.png|framed]]
 The accompanying image shows a partial specification that has three boolean inputs (a,b,c) and two boolean outputs (x,y). This specification is partial because it defines x as true when a or b is true (but defines no behavior when a and b are both false) and defines y as true when a and b are true or when c is true (but defines no behavior when a and b is not true or c is false). The property p0 is found to be true because r0 and r1 explicitly identify that x and y are both true when a and b are both true. Property p1 is false because while c implies y, the opposite does not hold. y is also true when a and b are true, but it could also be true when a and b is false, or c is false, because the behavior in that case is not specified. SpeAR will allow y to take on any value it wants in that instance.
 
