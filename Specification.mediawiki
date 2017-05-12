@@ -2,18 +2,18 @@ The specification is the main element used to describe an element and how it is 
 include required behaviors, but also capture information the element will monitor (inputs to the element), information the element will compute
 (outputs of the element), and explicit assumptions that the element requires of the environment it operates within.
 
-Each SpeAR specification contains the following sections. The Inputs, Outputs, and Requirements section are mandatory and are shown in bold, while the other sections are optional and provided for convenience to the user. The following pages provide more information on the function of each section of the specification and how to correctly define elements contained within them.
+Each SpeAR specification contains the following sections. The Inputs, Outputs, and Requirements section are mandatory, while the other sections are optional and provided for convenience to the user. The following pages provide more information on the function of each section of the specification and how to correctly define elements contained within them.
 * [[Imports|Imports]]
 * [[Units|Units]]
 * [[Types|Types]]
 * [[Constants|Constants]]
 * [[Patterns|Patterns]]
-* [[Variable|'''Inputs''']]
-* [[Variable|'''Outputs''']]
+* [[Variable|Inputs]]
+* [[Variable|Outputs]]
 * [[Variable|State]]
 * [[Macros|Macros]]
 * [[Constraint|Assumptions]]
-* [[Constraint|'''Requirements''']]
+* [[Constraint|Requirements]]
 * [[Constraint|Properties]]
 
 == Example ==
