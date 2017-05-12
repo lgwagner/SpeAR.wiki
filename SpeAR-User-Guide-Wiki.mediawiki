@@ -1,0 +1,5 @@
+Welcome to the SpeAR User Guide Wiki!
+
+Check out the site [[Outline|outline]], or start with the [[introduction]]. <br/>
+
+You may also wish to view the [https://github.com/lgwagner/SpeAR/issues list of bugs and feature requests]
