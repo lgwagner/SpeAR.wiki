@@ -17,7 +17,8 @@ In this component it is only necessary to have access to the the global data typ
 This component uses the user_input_type to capture the keypad entries. Looking closely at that enumeration, one may notice that there is a NULL entry. Since this analysis conducts synchronous validation then when the keypad is not being pressed is still an entry to the keypad processing component. 
 
 == [[Outputs]] ==
-[[File:Digital Readout(Labeled).png|frameless|left|150px]]
+[[images/150px-Digital_Readout(Labeled).png|frameless|left|150px]]
+
 The outputs of this component provides the left, middle, and right digits to the display. 
 
 == [[Macros]] ==
