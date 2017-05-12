@@ -26,7 +26,7 @@ Before running analysis, you must open the file in the SpeAR Editor. This is don
 [[images/thermostat_proj_exp.png]]
 
 In the SpeAR Editor View, you should see the contents of the thermostat.spear file.
- 
+
 [[images/thermostat_spear.png]]
 
 === Running logical entailment analysis ===
@@ -36,7 +36,6 @@ Logical entailment analysis it the primary SpeAR analysis. It checks whether eac
 There are two ways to run logical entailment analysis. The easiest way is to click the [[images/Logical_entailment.png]] button in the menu. The other way to run logical entailment analysis is to select SpeAR -> Check Logical Entailment from the menu. Use one of these two options to run logical entailment analysis on thermostat.spear. The Analysis Results View should appear automatically at the bottom of the SpeAR window.
 
 [[images/entailment_results.png]]
- 
 
 The green checkmark shows that each property has been proved valid. That is, each of the properties stated in the Properties section of the file is a logical consequence of the set of assumptions and requirements. This is also indicated by the word “Valid” for each property in the “Result” column.
 
@@ -64,21 +63,21 @@ If you selected “View Counterexample in Eclipse,” you should see the Counter
 [[images/counterex_entailment.png]]
 
 The columns “Step 1” and “Step 2” refer to the first and second timesteps, respectively. SpeAR typically finds a counterexample with a minimum number of steps. As you can see in the p_elatch row of the Counterexample View, the p_elatch property is initially true but then becomes false on the second timestep. To understand this property further, let’s look at the p_elatch statement in the thermostat_underspecified specification (i.e., in thermostat_underspecified.spear). It is as shown below.
- 
+
 [[images/p_elatch.png]]
 
 This property states that once the heater command is ERROR, it remains equal to ERROR. Reviewing the requirements, we see that r2 specifies the condition under which the heater_command is equal to ERROR. 
 
 [[images/r2_therm.png]]
- 
+
 If the timer is greater than TIMEOUT, then the heater_command is equal to ERROR. The TIMEOUT constant is set to 10 as shown in the ‘Constants’ section of the file.
- 
+
 [[images/constants_therm.png]]
 
 Looking back at the counterexample, we see that the timer is equal to 11 on Step 1 and is equal to 10 on Step 2. The timer appears to be “counting down,” but requirement r2 seems to indicate the author expected the timer to be counting up to TIMEOUT. Reviewing the thermostat_underspecified specification a second time reveals that no behavior has been specified for the timer. 
 
 Add a new requirement r3 to the Requirements section of the file. (If you wish, you may first save the file with a new name by going to File -> Save As in the menu.)
- 
+
 [[images/r3_therm.png]]
 
 After adding the new requirement, run logical entailment analysis again. All properties should now be proven valid.
@@ -89,42 +88,42 @@ After adding the new requirement, run logical entailment analysis again. All pro
 Logical entailment is only valid if the captured requirements and assumptions are not conflicting. When there is a conflict among requirements or assumptions, the logical conjunction of the constraints is false, and thus the logical implication of any property is vacuously true. 
 
 Let’s run consistency analysis on an example. First, open examples -> user-guide -> consistency -> consistency.spear in the SpeAR editor. 
- 
+
 [[images/consistency_proj_exp.png]]
 
 To run consistency analysis, click the [[images/Logical_consistency.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Logical Consistency from the menu. The Analysis Results View should appear automatically and show an invalid results for ‘consistent.’
- 
+
 [[images/consistency_spear.png]]
 
 By right-clicking on the word ‘consistent’ and selecting “Show Conflicting Constraints,” you can view a minimum (or near-minimum) set of conflicting constraints. In this case, the assumption a0 that x is positive and the requirement r0 that y is negative conflict with the requirement r1 that y is greater than x.
 
 [[images/conflicting_constraints.png]]
- 
+
 Consistency analysis can only identify conflicts that occur for all inputs within a finite number of steps (see [[Logical Consistency]]). A more powerful check for conflicts is called realizability analysis and is described in the next subsection.
 
 === Running realizability analysis ===
 While consistency analysis is useful, it is not sufficient to find all conflicts amongst the assumptions and requirements. In particular, if two requirements are only in conflict for some input values, the consistency check will not identify the conflict. Hence a more powerful check called realizability analysis was added to SpeAR. 
 
 A specification is ''realizable'' if it is possible to construct an implementation that satisfies all of the assumptions and requirements. Let’s look at an example. Open examples -> user-guide -> realizability -> realizabilityTest1.spear in the SpeAR Editor. 
- 
+
 [[images/realizabilityTest1_proj_exp.png]]
 
 To run realizability analysis, click the [[images/Realizability.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Realizability from the menu. The Analysis Results View should pop up, showing an invalid result for “SpeAR Realizability Result.” 
 
 [[images/realizabilityTest1_spear.png]]
- 
+
 Right-click on “SpeAR Realizability Result” and select “View Counterexample in Eclipse.” A realizability counterexample is a trace where two or more of the assumptions and requirements are in conflict. In this case, we have just two requirements and they are both shown to be false for this counterexample.
- 
+
 [[images/counterex_realizability.png]]
 
 The input value for a in this example is three. Note that when a is equal to three, requirement r1 says b is equal to two, but requirement r2 says that b is equal to four. This is clearly a conflict. 
 
 One possible solution is to change the condition of requirement r1 to be “a < 3.” Make this change, saving the file with a new name if you wish.
- 
+
 [[images/r1_realizabilityTest1.png]]
 
 Running realizability analysis a second time shows that the specification is now realizable.
- 
+
 [[images/realizabilityTest1_results_after_fix.png]]
 
 Realizability analysis is very important for finding conflicts amongst assumptions and requirements. Without it, the user is likely to prove some properties that are not actually true for all inputs. Note, for example, that without the fix to r1 in realizabilityTest1.spear, the user can prove the property that a is not equal to three, even though there is no such assumption about the input.
@@ -141,11 +140,11 @@ To create a new project, go to File -> New -> Project.
 [[images/new_project.png]]
 
 In the New Project Wizard, select General -> Project, and then click “Next.”
- 
+
 [[images/project_wizard.png]]
 
 Give your project a name and select a location for the project. In this example, we will create an “arithmetic” project. We recommend choosing a permanent location outside the workspace. Then click “Finish." 
- 
+
 [[images/new_project_finish.png]]
 
 A new project with your project name should appear in the Project Explorer View.
@@ -165,11 +164,11 @@ We will now walk through how to create a new specification using the SpeAR File 
 From the New File Wizard, select SpeAR -> Create new SpeAR specification file. Then click “Next.” 
 
 [[images/new_spear_spec_file.png]]
- 
+
 Confirm that the Container is the project you want the file added to. Give the file a name with the spear extension (we’ll use adder.spear in this example), and then click “Finish.” Note that hyphens are not allowed in SpeAR specification names, so it is best not to use them in the file names either.
 
 [[images/name_spear_spec.png]]
- 
+
 If you receive a pop-up asking if you want to convert your project to an Xtext project, select “Yes.”
 
 You should now see your new file in the Project Explorer View if you expand the project. You should also see the file contents in the Editor.
@@ -181,7 +180,7 @@ The template file includes all the possible sections of a SpeAR file together wi
 We will now fill in the contents of a specification for an adder (i.e., an addition operator) as an example. Note that the specification name matches the file name by default, so we do not need to modify the specification name. The first thing we need are two inputs to add. In the ‘Inputs’ section, add two input variables. We will need to pick a type for these. Let’s use integers for this example.
 
 [[images/inputs_adder.png]]
- 
+
 Note that there are two ways to declare the type. You can use the symbol ‘:’ or the phrase “is an.” (The phrase “is a” is also supported.)
 
 Next we need to declare the output. We do that in the ‘Outputs’ section of the file. Since this is a specification for adding two integers, the output will also be an integer.
