@@ -33,7 +33,7 @@ In the SpeAR Editor View, you should see the contents of the thermostat.spear fi
 
 Logical entailment analysis it the primary SpeAR analysis. It checks whether each of the properties is ''logically entailed'', or implied, by the conjunction of the assumptions and requirements. See [[Logical Entailment]] for further explanation of logical entailment analysis. 
 
-There are two ways to run logical entailment analysis. The easiest way is to click the [[images/logical_entailment.png]] button in the menu. The other way to run logical entailment analysis is to select SpeAR -> Check Logical Entailment from the menu. Use one of these two options to run logical entailment analysis on thermostat.spear. The Analysis Results View should appear automatically at the bottom of the SpeAR window.
+There are two ways to run logical entailment analysis. The easiest way is to click the [[images/Logical_entailment.png]] button in the menu. The other way to run logical entailment analysis is to select SpeAR -> Check Logical Entailment from the menu. Use one of these two options to run logical entailment analysis on thermostat.spear. The Analysis Results View should appear automatically at the bottom of the SpeAR window.
 
 [[images/entailment_results.png]]
  
