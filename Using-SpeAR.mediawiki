@@ -109,7 +109,7 @@ A specification is ''realizable'' if it is possible to construct an implementati
  
 [[images/realizabilityTest1_proj_exp.png]]
 
-To run realizability analysis, click the [[images/realizability.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Realizability from the menu. The Analysis Results View should pop up, showing an invalid result for “SpeAR Realizability Result.” 
+To run realizability analysis, click the [[images/Realizability.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Realizability from the menu. The Analysis Results View should pop up, showing an invalid result for “SpeAR Realizability Result.” 
 
 [[images/realizabilityTest1_spear.png]]
  
