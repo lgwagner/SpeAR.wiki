@@ -100,7 +100,7 @@ By right-clicking on the word ‘consistent’ and selecting “Show Conflicting
 
 [[images/conflicting_constraints.png]]
  
-Consistency analysis can only identify conflicts that occur for all inputs within a finite number of steps (see [[Appendix B]]). A more powerful check for conflicts is called realizability analysis and is described in the next subsection.
+Consistency analysis can only identify conflicts that occur for all inputs within a finite number of steps (see [[Logical Consistency]]). A more powerful check for conflicts is called realizability analysis and is described in the next subsection.
 
 === Running realizability analysis ===
 While consistency analysis is useful, it is not sufficient to find all conflicts amongst the assumptions and requirements. In particular, if two requirements are only in conflict for some input values, the consistency check will not identify the conflict. Hence a more powerful check called realizability analysis was added to SpeAR. 
@@ -111,7 +111,7 @@ A specification is ''realizable'' if it is possible to construct an implementati
 
 To run realizability analysis, click the [[images/realizability.png]] icon in the menu bar. Alternatively, select SpeAR -> Check Realizability from the menu. The Analysis Results View should pop up, showing an invalid result for “SpeAR Realizability Result.” 
 
-[[images/realizabilityTest1 spear.png]]
+[[images/realizabilityTest1_spear.png]]
  
 Right-click on “SpeAR Realizability Result” and select “View Counterexample in Eclipse.” A realizability counterexample is a trace where two or more of the assumptions and requirements are in conflict. In this case, we have just two requirements and they are both shown to be false for this counterexample.
  
