@@ -1,0 +1,27 @@
+== [[Introduction]] ==
+This component converts the user defied time input on the display into the internal representation in seconds.
+
+[[images/Compute_time.png|framed|right|compute_time.spear]]
+
+[[images/Seconds_to_Display_samples_sml.png|frameless|left]]
+
+== [[Inputs]] ==
+
+These are the input digits at the specific locations on the display (left, middle, right).
+
+[[images/150px-Digital_Readout(Labeled).png|frameless|left|150px]]
+
+== [[Outputs]] ==
+The output is the singular time value in seconds
+
+== [[Assumptions]] ==
+This section informs the model checker of the correct ranges of the input values.
+<blockquote>
+'''''Important Note''''' - You should ''always'' take great care when defining an assumption. An assumption limits the constraint space of the model checker. Mistakes may not be immediately discovered since it is completely reliant on user knowledge to give proper reasoning. Limit using assumptions if possible.
+</blockquote>
+
+== [[Requirements]] ==
+This is a simple calculation to change M:SS to seconds only.
+
+== [[Properties]] ==
+This property enforces that the time value is within the acceptable bounds.
