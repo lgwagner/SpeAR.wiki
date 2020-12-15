@@ -158,3 +158,8 @@ Sometimes one might want to use an existing specification to define the behavior
 If a pattern is necessary, it can be called in a function-call style, similar to a specification call, but without the ''spec'' keyword. The following examples shows how to use a pattern call.
 
 [[images/Pattern_call_expr.png|none]]
+
+==Datatype Cast Expressions==
+Sometimes one might want to cast a variable of one type to another. Spear supports casting from boolean to integer (btoi), real to integer (floor) and integer to real(real). 
+
+
