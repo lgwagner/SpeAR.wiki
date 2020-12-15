@@ -159,7 +159,7 @@ If a pattern is necessary, it can be called in a function-call style, similar to
 
 [[images/Pattern_call_expr.png|none]]
 
-==Datatype Cast Expressions==
-Sometimes one might want to cast a variable of one type to another. Spear supports casting from boolean to integer (btoi), real to integer (floor) and integer to real(real). 
+==Cast Expressions==
+Sometimes one might want to cast a variable of one type to another. Spear natively supports casting from boolean to integer (btoi), real to integer (floor) and integer to real(real). Any other type of casting expression can be accomplished using a user provided pattern.
 
-
+[[images/Cast_expressions.png|none]]
