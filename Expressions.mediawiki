@@ -147,6 +147,22 @@ Array update expressions allow one to change a single element of an array withou
 
 [[images/Array_update_expr.png|none]]
 
+==Set Membership==
+Spear supports reasoning about set membership for finite data types. Set membership reasoning requires the user pair a single element (for example, a single variable of an arbitrary type) and a collection of elements that describe the set. The two elements are combined with the "in" expression which expresses that the element on the left hand side of the "in" expression is a member of the element on the right-hand side.
+
+The following example shows the different types of set membership operations supported by Spear.
+
+[[images/Set_membership_example.png|none]]
+
+Each type of set membership operator is discussed further in the following subsections.
+
+===In Expressions===
+In expression are the combining element for set expressions. In expressions match an element of an arbitrary type on the left-hand side to the set described by the right hand side.
+
+===Set Expressions===
+
+===Interval Expressions===
+
 ==Specification Calls==
 Sometimes one might want to use an existing specification to define the behaviors of some elements of a current specification. This can be done by simply equating the outputs of an existing specification to variables within the specification being developed using a specification call. The following example shows how to constrain the value of ''x'' according to the constraints in specification ''called'' as applied to input ''a''.
 
