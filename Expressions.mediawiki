@@ -86,7 +86,7 @@ SpeAR supports logical expressions of and, or, xor, implies, and not. Logical ex
 [[images/Logical_exprs.png|none]]
 
 ==Arithmetic==
-SpeAR supports addition, subtraction, mutiplication, division, and modulus for integer and real typed expressions. The following example demonstrates each one for integer and real typed expressions.
+SpeAR supports addition, subtraction, multiplication, division, and modulus for integer and real typed expressions. The following example demonstrates each one for integer and real typed expressions.
 
 [[images/Arithmetic_expressions.png|none]]
 
@@ -128,7 +128,7 @@ Record update expressions allow one to change a single field of a record without
 [[images/Record_update_expr.png|none]]
 
 ===Arrays===
-Arrays are homogenous listss. To use an array it is often necessary to create one, access one or more elements of an existing array, or update one or more elements of an existing array. The following sections define how to define array expressions, array index expressions, and array update expressions for the following record type.
+Arrays are homogenous lists. To use an array it is often necessary to create one, access one or more elements of an existing array, or update one or more elements of an existing array. The following sections define how to define array expressions, array index expressions, and array update expressions for the following record type.
 
 [[images/Array_type_instance.png|none]]
 
@@ -157,9 +157,15 @@ The following example shows the different types of set membership operations sup
 Each type of set membership operator is discussed further in the following subsections.
 
 ===In Expressions===
-In expression are the combining element for set expressions. In expressions match an element of an arbitrary type on the left-hand side to the set described by the right hand side.
+In expressions are the combining element for set expressions. In expressions match an element of an arbitrary type on the left-hand side to the set described by the right hand side. In the following example, the macro m0 is assigned using a ''in'' expression. The reader should  as "Input1 is assigned one of the values in the set {A, C, E}."
+
+[[images/In_expression_example.png|none]]
+
+The right-hand side of ''in'' expressions could be a set expression (explained in the next subsection), an array expression, or an interval expression (for integer and real typed variables). 
 
 ===Set Expressions===
+Set expressions are a convenient way to collect 
+
 
 ===Interval Expressions===
 
