@@ -163,3 +163,21 @@ If a pattern is necessary, it can be called in a function-call style, similar to
 Sometimes one might want to cast a variable of one type to another. Spear natively supports casting from boolean to integer (btoi), real to integer (floor) and integer to real(real). Any other type of casting expression can be accomplished using a user provided pattern.
 
 [[images/Cast_expressions.png|none]]
+
+==Misc Expressions==
+There are several miscellaneous expressions that have been added to the Spear language for convenience to the specification writer. The following subsections show each.
+
+===Counter expression===
+This expression references the current step the model is during evaluation. This can be useful for conditional requirement specification as shown in the following example.
+
+[[images/Counter_expression.png|none]]
+
+===Count expression===
+This expression takes a boolean argument and returns how many times it has been true. This can be useful for tracking failures or count occurrences of interesting events in a specification. The following example shows it being used to count how many times a variable "failure" has been true.
+
+[[images/Count_expression.png|none]]
+
+===CCount expression===
+This expression takes a boolean argument and returns how many times it has been consecutively true. This can be useful for tracking failures or count occurrences of interesting events in a specification. The following example shows it being used to count how many times a variable "failure" has been consecutively true.
+
+[[images/Ccount_expression.png|none]]
