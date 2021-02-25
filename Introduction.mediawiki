@@ -12,3 +12,7 @@ This User Guide Wiki contains several sections. The [[Installation Instructions]
 == References ==
 
 <references/>
+
+== Supportive Documentation ==
+
+[SpeAR walkthrough](docs/Spear Walkthrough.pdf) "Spear Walkthrough Slides"
