@@ -13,6 +13,3 @@ This User Guide Wiki contains several sections. The [[Installation Instructions]
 
 <references/>
 
-== Supportive Documentation ==
-
-[[:File:docs/spear-walkthrough.pdf|Spear Walkthrough]]
