@@ -161,13 +161,17 @@ In expressions are the combining element for set expressions. In expressions mat
 
 [[images/In_expression_example.png|none]]
 
-The right-hand side of ''in'' expressions could be a set expression (explained in the next subsection), an array expression, or an interval expression (for integer and real typed variables). 
+The right-hand side of ''in'' expressions could be a set expression (explained in the next subsection), an array expression, or an interval expression (for integer and real typed variables).
 
 ===Set Expressions===
-Set expressions are a convenient way to collect 
+Set expressions are a convenient way to collect values that a user wants to check membership of. The only restriction on their use is that every element of the set is of the same type.
 
+The previous section's example illustrates the use of a set expression for the enumeration values A, C, and E.
 
 ===Interval Expressions===
+For numeric types (integers and reals) it can be more natural to reason whether or not a value lies within an interval. Interval expressions provide a mechanism for reasoning over intervals. The following example shows the use of interval expressions for integer and real type variables.
+
+[[images/Interval_expressions.png|none]] 
 
 ==Specification Calls==
 Sometimes one might want to use an existing specification to define the behaviors of some elements of a current specification. This can be done by simply equating the outputs of an existing specification to variables within the specification being developed using a specification call. The following example shows how to constrain the value of ''x'' according to the constraints in specification ''called'' as applied to input ''a''.
