@@ -15,4 +15,4 @@ This User Guide Wiki contains several sections. The [[Installation Instructions]
 
 == Supportive Documentation ==
 
-[[Special:Redirect/file/docs/spear-walkthrough.pdf]]
+[[:File:docs/spear-walkthrough.pdf|Spear Walkthrough]]
