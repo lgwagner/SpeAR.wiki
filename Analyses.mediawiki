@@ -13,5 +13,6 @@ Analyses that can be performed after a specification is completed are based on m
 * [[Logical Entailment]]
 * [[Logical Consistency]]
 * [[Realizability]]
+* [[Unique First Cause Test Generation]]
 * [[Pattern Validation]]
 * [[Type Vacuity Checking]]
